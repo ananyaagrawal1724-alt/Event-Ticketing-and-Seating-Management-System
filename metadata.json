@@ -1,0 +1,6 @@
+{
+  "name": "EventFlow — Event Ticketing & Seating Management System",
+  "description": "Commercial-grade event ticketing platform featuring interactive tiered seating maps, real-time seat locks, test checkout, digital passes with QR codes, admin management, ticket validation scanner, and relational DBMS analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
